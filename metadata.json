@@ -1,0 +1,7 @@
+{
+  "name": "Jemine Health",
+  "description": "A comprehensive patient adherence, health monitoring, and pharmacy loyalty platform powered by AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
